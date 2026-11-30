@@ -53,8 +53,6 @@ public class AbstractAppiumTest extends TesterraTest implements
     public void init() {
         // Add a `local.properties` to your resources folder to setup secrets, URLs, ...
         PROPERTY_MANAGER.loadProperties("local.properties");
-
-        WEB_DRIVER_MANAGER.setUserAgentConfig(Browsers.mobile_safari, (SafariMobileConfig) options -> {
     }
 
 }
