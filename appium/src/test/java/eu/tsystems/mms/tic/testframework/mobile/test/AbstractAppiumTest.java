@@ -23,8 +23,10 @@
 package eu.tsystems.mms.tic.testframework.mobile.test;
 
 import eu.tsystems.mms.tic.testframework.appium.AppiumCapabilityHelper;
+import eu.tsystems.mms.tic.testframework.appium.Browsers;
 import eu.tsystems.mms.tic.testframework.common.PropertyManagerProvider;
 import eu.tsystems.mms.tic.testframework.logging.Loggable;
+import eu.tsystems.mms.tic.testframework.mobile.driver.SafariMobileConfig;
 import eu.tsystems.mms.tic.testframework.testing.PageFactoryProvider;
 import eu.tsystems.mms.tic.testframework.testing.TesterraTest;
 import eu.tsystems.mms.tic.testframework.testing.UiElementFinderFactoryProvider;
@@ -51,6 +53,8 @@ public class AbstractAppiumTest extends TesterraTest implements
     public void init() {
         // Add a `local.properties` to your resources folder to setup secrets, URLs, ...
         PROPERTY_MANAGER.loadProperties("local.properties");
+
+        WEB_DRIVER_MANAGER.setUserAgentConfig(Browsers.mobile_safari, (SafariMobileConfig) options -> {
     }
 
 }
