@@ -33,7 +33,7 @@ This connector fully supports the Mobile Device Cloud of Deutsche Telekom MMS Gm
 | `>= 1.1`         | `>= 1.3`    |                                         |
 | `2.0 - 2.2`      | `2.0 - 2.3` |                                         |
 | `2.3`            | `2.4`       | Supports Appium Client 8.5.1/8.6.0      |
-| `>= 2.4`         | `>= 2.6`    | Supports Appium Client 9.x              |
+| `>= 2.4`         | `>= 2.6`    | Supports Appium Client 9.x/10.x         |
 
 Important notes:
 * Please check the matrix at https://github.com/appium/java-client?tab=readme-ov-file#compatibility-matrix if Appium Java Client matches to Selenium version
@@ -47,11 +47,11 @@ Gradle:
 
 ```groovy
 // Version from this module
-implementation 'io.testerra:appium:2.6'
+implementation 'io.testerra:appium:2.8'
 // Used Testerra version
-implementation 'io.testerra:driver-ui:2.11'
-implementation 'io.testerra:report-ng:2.11'
-implementation 'io.appium:java-client:9.2.3'
+implementation 'io.testerra:driver-ui:2.13'
+implementation 'io.testerra:report-ng:2.13'
+implementation 'io.appium:java-client:10.0.0'
 ```
 
 Maven:
@@ -61,23 +61,23 @@ Maven:
 <dependency>
     <groupId>io.testerra</groupId>
     <artifactId>appium</artifactId>
-    <version>2.6</version>
+    <version>2.8</version>
 </dependency>
 <!-- Used Testerra version -->
 <dependency>
     <groupId>io.testerra</groupId>
     <artifactId>driver-ui</artifactId>
-    <version>2.11</version>
+    <version>2.13</version>
 </dependency>
 <dependency>
     <groupId>io.testerra</groupId>
     <artifactId>report-ng</artifactId>
-    <version>2.11</version>
+    <version>2.13</version>
 </dependency>
 <dependency>
     <groupId>io.appium</groupId>
     <artifactId>java-client</artifactId>
-    <version>9.2.3</version>
+    <version>10.0.0</version>
     <!-- Needed for correct Testerra logging -->
     <exclusions>
         <exclusion>
